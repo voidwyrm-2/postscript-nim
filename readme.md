@@ -1,3 +1,3 @@
 # PostScript
 
-Just a PostScript interpreter
+A PostScript interpreter written in Nim

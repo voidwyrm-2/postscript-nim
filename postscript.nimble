@@ -11,3 +11,5 @@ bin           = @["postscript"]
 # Dependencies
 
 requires "nim >= 2.2.2"
+
+requires "noise >= 0.1.10"
