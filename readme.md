@@ -1,3 +1,3 @@
 # PostScript
 
-A PostScript interpreter written in Nim
+A [PostScript](https://en.m.wikipedia.org/wiki/PostScript) interpreter written in Nim.
